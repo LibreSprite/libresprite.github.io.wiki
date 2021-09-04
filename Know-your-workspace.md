@@ -42,6 +42,12 @@ Clicking Ok will create the new canvas
 
 ![](https://images2.imgbox.com/27/96/yyFqNpVv_o.png)
 
+*To enter in advance mode you can press "F11", you can go back to normal mode pressing "F11" again.*
+
+To see/modify all the available shortcuts, you can go to Edit --> Keyboard Shortcuts or press "Ctrl + Alt + Shift + K"
+
+![](https://images2.imgbox.com/8e/5d/agWrxKHd_o.png)
+
 ## Color and Palettes
 
 In the top left side we will see the following options for the color palette.
@@ -176,4 +182,6 @@ A window will open where you could choose the place and the format in which the 
 By default it will be saved in a .ase file so that it can be edited later, but there are also several
 options that you can choose from depending on the need.
 
+If you want to export with a different size, the "save copy as" item in the file menu has a "resize" option.
 
+![](https://images2.imgbox.com/14/82/laaovYqr_o.png)
