@@ -29,8 +29,6 @@ To create a blank file we go to: Files -> New or press Ctrl + N
 
 A window will open in which the canvas feature will be edited.
 
-![](https://images2.imgbox.com/48/5f/EbED5Fte_o.png)
-
 1. Dimensions: Here you select the size of pixels to work with in width and height.
 2. Color mode: Here you choose the color mode with which you are going to work, these are RGB, Cascade and Indexed (Later we will see more about these modes).
 3. Background: This option allows you to select which background the canvas will start with, it
